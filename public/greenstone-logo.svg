@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 80" role="img" aria-labelledby="title desc">
+  <title id="title">GreenStone Landscaping logo</title>
+  <desc id="desc">Minimal logo with a leaf and stone icon next to GreenStone Landscaping text.</desc>
+  <g transform="translate(4 8)">
+    <rect x="0" y="0" width="64" height="64" rx="16" fill="#F3F5F2" />
+    <ellipse cx="30" cy="51" rx="16" ry="7" fill="#B08A66" opacity="0.86" />
+    <path d="M16 43C24 28 37 19 50 18C45 31 34 44 20 48" fill="#2F6A45" />
+    <path d="M18 46C30 45 41 38 48 28" stroke="#1F4D34" stroke-width="3" stroke-linecap="round" />
+  </g>
+  <text
+    x="82"
+    y="39"
+    fill="#1F4D34"
+    font-family="Manrope, Arial, sans-serif"
+    font-size="30"
+    font-weight="800"
+    letter-spacing="0.2"
+  >
+    GreenStone
+  </text>
+  <text
+    x="84"
+    y="60"
+    fill="#6D8E73"
+    font-family="Source Sans 3, Arial, sans-serif"
+    font-size="18"
+    font-weight="600"
+    letter-spacing="0.8"
+  >
+    LANDSCAPING
+  </text>
+</svg>
